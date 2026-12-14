@@ -21,7 +21,9 @@ and manual dispatches. It:
 The workflow has read-only repository permission, does not persist checkout
 credentials, receives no secrets, and cancels superseded runs for the same
 branch or pull request. Third-party workflow dependencies are pinned to commit
-SHAs. Dependabot proposes their updates monthly.
+SHAs. Dependabot proposes their updates monthly. It groups version updates
+for `github/codeql-action/*` in one PR so initialization and analysis keep
+the same revision.
 
 Dependabot creates update proposals; CI validates them but does not approve or
 merge them. Repository maintainers review and merge dependency PRs, synchronize
